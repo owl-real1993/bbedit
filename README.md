@@ -123,3 +123,4 @@ Yes. Double-click a result to open the file in its own window, and the Multi-Fil
 Bbedit is a product of Bare Bones Software, Inc. Windows is a trademark of Microsoft Corporation. All other product names mentioned are the property of their respective owners. Feature availability and interface details may differ between platform releases.
 
 <!-- m:30c2aa6686 -->
+
